@@ -16,9 +16,9 @@ header('Location: ...') відправляє клієнту HTTP-заголов�
 
 
 
-## Фрагменти коду
 
-## create.php
+
+ create.php
 <?php
 session_start();
 
@@ -27,7 +27,7 @@ if (!isset($_SESSION['is_logged_in']) \vert{}\vert{}$_SESSION['is_logged_in'] !=
     exit;
 }
 
-## Авторизація (`login.php`)
+Авторизація (`login.php`)
 ```php
 <?php
 session_start();
